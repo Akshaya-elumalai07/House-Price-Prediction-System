@@ -38,7 +38,11 @@ Project Files
 - "app.py" – Streamlit application
 - "house_price_model.pkl" – Trained ML model
 - "requirements.txt" – Required libraries
-- "House_Price_Prediction_System.ipynb" – Model development notebook
+## Live Demo
+
+Try the deployed application here:
+
+[House Price Prediction System – Streamlit App](https://akshaya-elumalai07-house-price-prediction-system-app-ncrtta.streamlit.app/)
 
 Author
 
